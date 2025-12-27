@@ -1,0 +1,44 @@
+[2025-12-26 19:18:00] [INFO] [User: guest] [IP: ::1] New user registered: levitebit34@gmail.com with role: instructor
+[2025-12-26 19:20:52] [INFO] [User: 2] [IP: ::1] User logged in: levitebit34@gmail.com
+[2025-12-26 19:34:16] [INFO] [User: guest] [IP: ::1] New user registered: aeg@gmail.com with role: student
+[2025-12-26 19:38:42] [INFO] [User: 2] [IP: ::1] User logged in: levitebit34@gmail.com
+[2025-12-26 20:17:35] [WARNING] [User: guest] [IP: ::1] Failed login attempt for: admin@learningplatform.com
+[2025-12-26 20:18:18] [WARNING] [User: guest] [IP: ::1] Failed login attempt for: admin@learningplatform.com
+[2025-12-26 20:20:26] [WARNING] [User: guest] [IP: ::1] Failed login attempt for: admin@learningplatform.com
+[2025-12-26 20:21:40] [WARNING] [User: guest] [IP: ::1] Failed login attempt for: admin@learningplatform.com
+[2025-12-26 20:28:51] [INFO] [User: 1] [IP: ::1] User logged in: admin@learningplatform.com
+[2025-12-26 20:31:21] [INFO] [User: 1] [IP: ::1] User logged in: admin@learningplatform.com
+[2025-12-26 20:31:46] [INFO] [User: 1] [IP: ::1] User logged in: admin@learningplatform.com
+[2025-12-26 20:32:48] [WARNING] [User: 1] [IP: ::1] Failed login attempt for: levitebit34@gmail.com
+[2025-12-26 20:32:56] [WARNING] [User: 1] [IP: ::1] Failed login attempt for: levitebit34@gmail.com
+[2025-12-26 20:33:03] [WARNING] [User: 1] [IP: ::1] Failed login attempt for: levitebit34@gmail.com
+[2025-12-26 20:33:57] [INFO] [User: guest] [IP: ::1] New user registered: gear@gmail.com with role: student
+[2025-12-26 20:36:12] [INFO] [User: 1] [IP: ::1] New user registered: levitebit34@gmail.com with role: instructor
+[2025-12-26 20:41:53] [INFO] [User: 1] [IP: ::1] User logged in: admin@learningplatform.com
+[2025-12-26 20:43:08] [INFO] [User: 1] [IP: 192.168.16.113] User logged in: admin@learningplatform.com
+[2025-12-26 20:50:59] [INFO] [User: 1] [IP: ::1] User logged in: admin@learningplatform.com
+[2025-12-26 20:51:45] [INFO] [User: 3] [IP: ::1] User logged in: levitebit34@gmail.com
+[2025-12-26 21:09:44] [INFO] [User: guest] [IP: 192.168.16.113] New user registered: ngum@gmail.com with role: student
+[2025-12-26 21:17:15] [INFO] [User: 4] [IP: 192.168.16.113] User enrolled in free course: My first Gluerella course
+[2025-12-26 21:34:51] [INFO] [User: 3] [IP: ::1] User enrolled in free course: My first Gluerella course
+[2025-12-26 22:15:57] [INFO] [User: 4] [IP: 192.168.16.113] User enrolled in free course: delete
+[2025-12-26 22:19:50] [INFO] [User: guest] [IP: ::1] New user registered: jo@gmail.com with role: student
+[2025-12-26 22:20:10] [INFO] [User: 5] [IP: ::1] User enrolled in free course: delete
+[2025-12-26 22:26:56] [INFO] [User: guest] [IP: ::1] New user registered: nesrine@gmail.com with role: instructor
+[2025-12-26 22:31:49] [ERROR] [User: 6] [IP: ::1] Stripe library not found. Please run 'composer install'.
+[2025-12-26 23:06:35] [INFO] [User: 4] [IP: 192.168.16.113] User enrolled in free course: www
+[2025-12-26 23:14:27] [ERROR] [User: 5] [IP: ::1] Enrollment error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '5-3' for key 'unique_enrollment'
+[2025-12-26 23:14:31] [ERROR] [User: 5] [IP: ::1] Enrollment error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '5-3' for key 'unique_enrollment'
+[2025-12-26 23:14:42] [ERROR] [User: 5] [IP: ::1] Enrollment error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '5-3' for key 'unique_enrollment'
+[2025-12-26 23:16:02] [ERROR] [User: 5] [IP: ::1] Enrollment error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '5-3' for key 'unique_enrollment'
+[2025-12-26 23:17:19] [ERROR] [User: 5] [IP: ::1] Enrollment error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '5-3' for key 'unique_enrollment'
+[2025-12-26 23:17:35] [ERROR] [User: 5] [IP: ::1] Enrollment error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '5-3' for key 'unique_enrollment'
+[2025-12-26 23:18:24] [INFO] [User: 3] [IP: ::1] User enrolled in free course: delete
+[2025-12-26 23:18:53] [INFO] [User: 5] [IP: ::1] User enrolled in free course: delete
+[2025-12-26 23:22:24] [INFO] [User: 5] [IP: ::1] User enrolled in free course: woooow!!!
+[2025-12-26 23:24:07] [INFO] [User: 5] [IP: ::1] Certificate generated for User 5 in Course 3: CERT-39965D7C-2025
+[2025-12-26 23:47:37] [INFO] [User: guest] [IP: ::1] New user registered: bih@gmail.com with role: student
+[2025-12-26 23:47:49] [INFO] [User: 7] [IP: ::1] User enrolled in free course: delete
+[2025-12-26 23:52:24] [INFO] [User: 7] [IP: ::1] Certificate generated for User 7 in Course 3: CERT-76E34EE5-2025
+[2025-12-26 23:56:04] [INFO] [User: 4] [IP: 192.168.16.113] User logged in: ngum@gmail.com
+[2025-12-26 23:56:10] [INFO] [User: 4] [IP: 192.168.16.113] Certificate generated for User 4 in Course 3: CERT-ABFD831D-2025
